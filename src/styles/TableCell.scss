@@ -1,0 +1,25 @@
+.table-cell {
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+
+  &.header-cell {
+    font-weight: bold;
+    background: #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  &.frozen-cell {
+    background: #f7f7f7;
+    z-index: 5;
+  }
+
+  &:nth-child(even):not(.header-cell) {
+    background: #f9f9f9;
+  }
+}
